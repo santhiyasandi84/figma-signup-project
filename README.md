@@ -1,1 +1,1 @@
-# figma-signup-project
+A simple beginner-friendly Student Registration website with Register, Login, and Dashboard pages using HTML, CSS, JavaScript, Node.js, and Express.# figma-signup-project
